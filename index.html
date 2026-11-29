@@ -13,7 +13,7 @@
   gtag('config', 'G-V765FG4LQC');
 </script>
 <title>Christophior — An independent software company in Austin, Texas</title>
-<meta name="description" content="Christophior is an independent software company in Austin, Texas. We build products, run them, and keep the ones that earn their place. Cordia for iPhone, an Apple TV player, and Opening Soon TX.">
+<meta name="description" content="Christophior is an independent software company in Austin, Texas. We build products, run them, and keep the ones that earn their place. Marquee and Corso for Apple TV, Opening Soon TX, and Cordia for iPhone.">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#FAF8F3" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0D0D0C" media="(prefers-color-scheme: dark)">
@@ -46,10 +46,11 @@
   "url": "https://www.christophior.com",
   "logo": "https://www.christophior.com/images/favicon-512-paper.png",
   "email": "hello@christophior.com",
+  "foundingDate": "2023-01-03",
   "description": "An independent software company in Austin, Texas. Builds and operates its own consumer products.",
   "founder": {"@type": "Person", "name": "Chris Villarreal", "url": "https://www.christophior.com/founder"},
   "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressRegion": "TX", "addressCountry": "US"},
-  "sameAs": ["https://github.com/christophior", "https://twitter.com/christophior", "https://www.linkedin.com/in/christophior"]
+  "sameAs": ["https://twitter.com/christophior", "https://www.linkedin.com/in/christophior"]
 }
 </script>
 
@@ -138,11 +139,12 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
 .js .sec.in h2{opacity:1}
 
 /* portfolio grid */
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .co{--acc:var(--ink);display:flex;flex-direction:column;background:var(--bench);border-radius:18px;padding:24px;min-height:300px;transition:background-color .45s ease,transform .5s cubic-bezier(.2,.7,.2,1)}
 .co:hover{transform:translateY(-4px)}
 .co .top{display:flex;justify-content:space-between;align-items:flex-start}
 .logo{width:52px;height:52px;border-radius:14px;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:500;font-size:22px;letter-spacing:-0.03em}
+.logo.img{background:none;overflow:hidden}.logo.img img{width:100%;height:100%;object-fit:cover;display:block}
 .logo.ghost{background:transparent;border:1.5px dashed var(--soft);color:var(--soft)}
 .co .stage{color:var(--soft);display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
 .co .stage::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--soft);display:inline-block}
@@ -248,8 +250,8 @@ kbd{font:inherit;font-size:12px;border:1px solid var(--line);border-radius:5px;p
   <section class="hero"><div class="wrap">
     <h1 id="h1">Christophior is an independent software company in Austin, Texas. <span class="sub">We build products, run them, and keep the ones that earn their place.</span></h1>
     <div class="facts mono">
-      <span>Founded <b>[[2023]]</b></span>
-      <span class="on"><b>3 active</b></span>
+      <span>Founded <b>2023</b></span>
+      <span class="on"><b>4 active</b></span>
       <span>2 retired</span>
       <span>Austin, TX</span>
       <span>Independent, no outside capital</span>
@@ -261,28 +263,36 @@ kbd{font:inherit;font-size:12px;border:1px solid var(--line);border-radius:5px;p
     <div class="body">
       <div class="grid">
 
-        <a class="co" href="https://trycordia.com" style="--acc:#D9786A">
-          <div class="top"><span class="logo" aria-hidden="true">C</span><span class="stage live mono">Live · [[2026]]</span></div>
-          <h3>Cordia</h3>
-          <p class="cat">Consumer health · iPhone</p>
-          <p class="what">A pregnancy companion for iPhone. [[One line on what makes it different.]]</p>
-          <div class="meta mono"><span>CHR-003</span><span class="go">trycordia.com</span></div>
-        </a>
-
-        <a class="co" href="#portfolio" style="--acc:#3C63C9">
-          <div class="top"><span class="logo ghost" aria-hidden="true">TV</span><span class="stage build mono">Building</span></div>
-          <h3>[[Apple TV app]]</h3>
+        <a class="co" href="https://www.corsotv.com" style="--acc:#3C63C9">
+          <div class="top"><span class="logo img" aria-hidden="true"><img src="/images/products/corso.png" alt="" width="52" height="52" loading="lazy"></span><span class="stage build mono">Beta</span></div>
+          <h3>Corso</h3>
           <p class="cat">Media · Apple TV</p>
-          <p class="what">An IPTV player for Apple TV. Bring your own playlist, a guide you can read from the couch, playback that just works.</p>
-          <div class="meta mono"><span>CHR-005</span><span class="go">[[TestFlight, Dec 2026]]</span></div>
+          <p class="what">All your channels. None of the mess. The Apple TV player for the Xtream login or M3U playlist you already have.</p>
+          <div class="meta mono"><span>CHR-005</span><span class="go">corsotv.com</span></div>
         </a>
 
-        <a class="co" href="https://openingsoontx.com" style="--acc:#C4921F">
-          <div class="top"><span class="logo ghost" aria-hidden="true">OS</span><span class="stage build mono">Exploring</span></div>
+        <a class="co" href="https://marqueeplayer.app" style="--acc:#8E8E93">
+          <div class="top"><span class="logo img" aria-hidden="true"><img src="/images/products/marquee.png" alt="" width="52" height="52" loading="lazy"></span><span class="stage build mono">Beta</span></div>
+          <h3>Marquee</h3>
+          <p class="cat">Media · Apple TV</p>
+          <p class="what">Your Plex library on Apple TV. A simple, clean player that feels like it came with your Apple TV and shows only your library.</p>
+          <div class="meta mono"><span>CHR-006</span><span class="go">marqueeplayer.app</span></div>
+        </a>
+
+        <a class="co" href="https://openingsoontx.com" style="--acc:#E07A5F">
+          <div class="top"><span class="logo img" aria-hidden="true"><img src="/images/products/openingsoontx.svg" alt="" width="52" height="52" loading="lazy"></span><span class="stage live mono">Live</span></div>
           <h3>Opening Soon TX</h3>
           <p class="cat">Local discovery · Web</p>
-          <p class="what">[[What is opening near you, before it opens. Restaurants, shops, and places across Texas.]]</p>
+          <p class="what">What is opening next across Texas. New restaurants, shops and gyms in Austin, San Antonio, the Rio Grande Valley and Dallas–Fort Worth, with dates and the records behind them.</p>
           <div class="meta mono"><span>CHR-004</span><span class="go">openingsoontx.com</span></div>
+        </a>
+
+        <a class="co" href="https://www.trycordia.com" style="--acc:#C4725A">
+          <div class="top"><span class="logo img" aria-hidden="true"><img src="/images/products/cordia.svg" alt="" width="52" height="52" loading="lazy"></span><span class="stage build mono">In development</span></div>
+          <h3>Cordia</h3>
+          <p class="cat">Consumer health · iPhone</p>
+          <p class="what">A pregnancy companion for iPhone. Your pregnancy, on your home screen.</p>
+          <div class="meta mono"><span>CHR-003</span><span class="go">trycordia.com</span></div>
         </a>
 
       </div>
@@ -307,9 +317,9 @@ kbd{font:inherit;font-size:12px;border:1px solid var(--line);border-radius:5px;p
     <h2>Updates<span class="mono">What changed, when</span></h2>
     <div class="body">
       <div class="rows">
-        <div class="row log"><span class="no mono">[[2026-11-02]]</span><span class="name">[[Apple TV app]]</span><span class="what">[[First live stream playing on a real Apple TV. Guide is next.]]</span></div>
-        <div class="row log"><span class="no mono">[[2026-10-xx]]</span><span class="name">Opening Soon TX</span><span class="what">[[Domain, first data source, landing page.]]</span></div>
-        <div class="row log"><span class="no mono">[[2026-10-xx]]</span><span class="name">Cordia</span><span class="what">[[What shipped in the last release, in one line.]]</span></div>
+        <div class="row log"><span class="no mono">2026-11</span><span class="name">Corso</span><span class="what">Beta opened on TestFlight.</span></div>
+        <div class="row log"><span class="no mono">2026-11</span><span class="name">Marquee</span><span class="what">Beta opened on TestFlight.</span></div>
+        <div class="row log"><span class="no mono">2026-10</span><span class="name">Opening Soon TX</span><span class="what">Launched, tracking new openings across Texas.</span></div>
         <div class="row log"><span class="no mono">2026-09-21</span><span class="name">Christophior</span><span class="what">christophior.com rebuilt as a static site with the paper and ink brand.</span></div>
       </div>
     </div>
@@ -322,7 +332,7 @@ kbd{font:inherit;font-size:12px;border:1px solid var(--line);border-radius:5px;p
         <img src="/images/profile-photo-1000x1000-paper.png" alt="Chris Villarreal" width="200" height="200">
         <div>
           <p class="lede">Founded and run by Chris Villarreal, after more than a decade in payments and commerce at PayPal and Dosh. Everything Christophior ships is designed, built, and operated by one person, with help from the tools that deserve it.</p>
-          <p class="small">We do not take client work. We occasionally collaborate when a product overlaps with ours. More about the founder, including what he is open to, is on the <a class="inl" href="/founder/">founder page</a>.</p>
+          <p class="small">Christophior does not take client work, but the door is open. If you are building something nearby, or have an opportunity worth a conversation, <a class="inl" href="#contact">get in touch</a>. More about the founder is on the <a class="inl" href="/founder/">founder page</a>.</p>
         </div>
       </div>
     </div>
@@ -331,7 +341,7 @@ kbd{font:inherit;font-size:12px;border:1px solid var(--line);border-radius:5px;p
   <section class="sec" id="contact"><div class="wrap">
     <h2>Contact</h2>
     <div class="body">
-      <p class="lede">Press, partnerships, and support for any product. One address.</p>
+      <p class="lede">Press, partnerships, opportunities, or just to say hello. For help with an app, use the support address on its site.</p>
       <button class="mail" id="mail" type="button" aria-label="Copy email address hello@christophior.com"><span class="a">hello@christophior.com</span><span class="b" aria-hidden="true">Copied. Talk soon.</span></button>
       <p class="hint">Click to copy, or <a class="inl" href="mailto:hello@christophior.com">open your mail app</a>.</p>
     </div>
@@ -344,7 +354,6 @@ kbd{font:inherit;font-size:12px;border:1px solid var(--line);border-radius:5px;p
     <span>&copy; 2026 Christophior LLC, Austin, Texas <span class="kbd">Press <kbd>T</kbd> to switch theme</span></span>
     <nav aria-label="Elsewhere">
       <a href="/founder/">Founder</a>
-      <a href="https://github.com/christophior">GitHub</a>
       <a href="https://twitter.com/christophior">X</a>
       <a href="https://www.linkedin.com/in/christophior">LinkedIn</a>
     </nav>
